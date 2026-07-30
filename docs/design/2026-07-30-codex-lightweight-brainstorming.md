@@ -8,7 +8,7 @@
 
 ## 已确认约束
 
-- 调用名保持为 `$brainstorming`。
+- 调用名为 `$codex-brainstorming`，与仓库、Skill 目录和受管注册名保持一致。
 - 支持显式调用及少量明确的头脑风暴关键词，不再覆盖所有功能建设和行为修改。
 - 不设置固定的设计确认或执行确认。
 - Codex Plan Mode 是实施计划的唯一主导者；Skill 不生成第二套实施计划。
@@ -21,7 +21,7 @@
 
 采用“设计与实施计划分离”的单一职责模型：
 
-- `brainstorming` 负责理解意图、检查隐含假设、比较方案、明确范围和验收标准，并保存设计记录。
+- `codex-brainstorming` 负责理解意图、检查隐含假设、比较方案、明确范围和验收标准，并保存设计记录。
 - Plan Mode 负责调查、问答和最终 `<proposed_plan>`；该计划只保留在 Codex 任务记录中。
 - 开始实施后，不重新设计、不复制 Plan Mode 计划，也不再次要求确认。
 
@@ -52,7 +52,7 @@ codex-brainstorming/
 ├── README.md
 ├── LICENSE
 ├── docs/design/
-└── brainstorming/
+└── codex-brainstorming/
     ├── SKILL.md
     └── agents/openai.yaml
 ```
@@ -65,9 +65,9 @@ codex-brainstorming/
 
 验收要求：
 
-- `$brainstorming` 和限定关键词可触发，普通修复、直接实施和已有计划不会误触发。
+- `$codex-brainstorming` 和限定关键词可触发，普通修复、直接实施和已有计划不会误触发。
 - Plan Mode 下只形成一份实施计划；执行开始时只落设计文档。
 - Goal Mode 不出现 Skill 制造的固定确认点。
-- Codex 只有一个有效轻量 `brainstorming` 实例，来源指向独立仓库。
+- Codex 只有一个有效轻量 `codex-brainstorming` 实例，来源指向独立仓库。
 - Claude、Antigravity、原版 Superpowers 和隐藏旧路由保持不变。
 - GitHub 仓库公开可访问，`main` 已推送且本地工作树干净。

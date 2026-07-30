@@ -2,7 +2,7 @@
 
 A lightweight brainstorming and design-record workflow for Codex.
 
-This Skill keeps the useful parts of design exploration without turning them into a mandatory approval gate. It is intended for explicit `$brainstorming` use or clear requests such as:
+This Skill keeps the useful parts of design exploration without turning them into a mandatory approval gate. It is intended for explicit `$codex-brainstorming` use or clear requests such as:
 
 - 头脑风暴
 - 梳理方案
@@ -22,19 +22,19 @@ It should not be inferred merely because a task fixes a bug, edits files, implem
 
 ## Install
 
-The installable Skill is the [`brainstorming`](brainstorming) subdirectory.
+The installable Skill is the [`codex-brainstorming`](codex-brainstorming) subdirectory.
 
 For a simple local installation, copy or link that directory into the Codex Skill root:
 
 ```bash
-ln -s /absolute/path/to/codex-brainstorming/brainstorming \
-  ~/.codex/skills/brainstorming
+ln -s /absolute/path/to/codex-brainstorming/codex-brainstorming \
+  ~/.codex/skills/codex-brainstorming
 ```
 
 Managed environments can install the same subdirectory into their Codex Agent-private Skill layer.
 
 ## Maintain
 
-Edit and validate the repository checkout first. After committing and pushing, refresh the managed Codex installation from the `brainstorming` subdirectory.
+Edit and validate the repository checkout first. After committing and pushing, refresh the managed Codex installation from the `codex-brainstorming` subdirectory.
 
 The repository-level [`docs/design`](docs/design) directory records design decisions for this Skill. It is not part of the installed Skill package.

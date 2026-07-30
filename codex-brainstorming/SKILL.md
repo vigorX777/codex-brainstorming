@@ -1,9 +1,9 @@
 ---
-name: brainstorming
-description: "Clarify and record a design only when the user explicitly invokes $brainstorming or clearly asks to 头脑风暴, 梳理方案, 比较几种思路, 先讨论设计, or 发散/收敛方案. Do not infer usage merely from routine fixes, direct edits, implementation of an existing plan, PLEASE IMPLEMENT THIS PLAN, Goal Mode, or already-confirmed work."
+name: codex-brainstorming
+description: "Clarify and record a design only when the user explicitly invokes $codex-brainstorming or clearly asks to 头脑风暴, 梳理方案, 比较几种思路, 先讨论设计, or 发散/收敛方案. Do not infer usage merely from routine fixes, direct edits, implementation of an existing plan, PLEASE IMPLEMENT THIS PLAN, Goal Mode, or already-confirmed work."
 ---
 
-# Brainstorming
+# Codex Brainstorming
 
 Use brainstorming as a design-analysis workflow, not as an approval gate.
 
