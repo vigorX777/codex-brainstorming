@@ -1,6 +1,6 @@
 # Codex Brainstorming
 
-A lightweight brainstorming and design-record workflow for Codex.
+A lightweight brainstorming, design-record, and visual exploration workflow tailored for Codex.
 
 This Skill keeps the useful parts of design exploration without turning them into a mandatory approval gate. It is intended for explicit `$codex-brainstorming` use or clear requests such as:
 
@@ -12,13 +12,14 @@ This Skill keeps the useful parts of design exploration without turning them int
 
 It should not be inferred merely because a task fixes a bug, edits files, implements an existing plan, runs in Goal Mode, or continues already-confirmed work.
 
-## Behavior
+## Key Capabilities
 
-- Clarifies material ambiguity and challenges assumptions.
-- Records the agreed design before implementation.
-- Lets Codex Plan Mode remain the only implementation-plan owner.
-- Continues directly after design and planning; there is no fixed second confirmation.
-- Preserves targeted approval for irreversible or high-impact external actions.
+- **Adaptive Task Scale Framing**: Classifies tasks into Spike (feasibility probe), Bounded (scoped modification), or Architectural (subsystem/interface redesign) to scale analysis depth without adding artificial stopping gates.
+- **Deep Design Analysis & Decomposition**: Challenges assumptions, asks focused questions one at a time, decomposes multi-subsystem requests, and evaluates 2-3 approaches with trade-offs and ruthless YAGNI.
+- **Visual Companion**: Interactive browser-based companion (`scripts/` and `visual-companion.md`) for real-time UI mockups, architecture diagrams, and side-by-side design options.
+- **Design Record & Self-Review**: Preserves agreed designs under `docs/design/` with a built-in self-review check (placeholders, consistency, scope, ambiguity) before writing code.
+- **Codex Plan Mode & Goal Mode Native**: Lets Codex Plan Mode remain the sole implementation-plan owner. Continues smoothly toward the goal in Goal Mode without redundant approvals.
+- **Targeted Safety Pauses**: Preserves pauses strictly for irreversible actions (data deletion, message sending, financial spend, permission changes, production actions).
 
 ## Install
 
