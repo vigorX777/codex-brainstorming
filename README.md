@@ -34,6 +34,31 @@ ln -s /absolute/path/to/codex-brainstorming/codex-brainstorming \
 
 Managed environments can install the same subdirectory into their Codex Agent-private Skill layer.
 
+## Visual Companion Runtime
+
+The optional browser-based Visual Companion lives under `codex-brainstorming/scripts/` and uses only Node.js built-in modules (`http`, `crypto`, `fs`, RFC 6455 WebSocket + `fs.watch` hot reload) plus `bash`.
+
+- **Prerequisites**: Node.js and `bash` (no `npm install` or third-party packages required).
+- **Start / Stop**:
+  ```bash
+  # Launch background companion bound to a project session directory (.superpowers/brainstorm/<id> or /tmp)
+  bash codex-brainstorming/scripts/start-server.sh --project-dir /path/to/project
+  bash codex-brainstorming/scripts/stop-server.sh <session-dir>
+  ```
+- **Session Security & Lifecycle**: Each session generates a 32-byte random `?key=` bootstrap secret stored in a port-scoped `HttpOnly; SameSite=Strict` cookie, validates WebSocket `Origin`, blocks path traversal/symlink escapes, and auto-exits after 4 hours of inactivity or when the host PID exits.
+
+## Repository Layout
+
+```text
+.
+├── codex-brainstorming/        # Installable Codex Skill package
+│   ├── SKILL.md                # Trigger rules, Task Scale Framing & workflow
+│   ├── visual-companion.md     # Visual Companion protocol and UI component guide
+│   ├── agents/openai.yaml      # Skill UI metadata
+│   └── scripts/                # Zero-dependency Node.js companion server & bash helpers
+└── docs/design/                # Repository-level design decisions (not installed)
+```
+
 ## Maintain
 
 Edit and validate the repository checkout first. After committing and pushing, refresh the managed Codex installation from the `codex-brainstorming` subdirectory.
